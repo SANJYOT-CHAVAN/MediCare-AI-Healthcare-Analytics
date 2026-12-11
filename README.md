@@ -106,17 +106,3 @@ medicare_ai_project/
 └── reports/
     └── (metrics.json is generated here)
 ```
-
-## Interview talking points
-
-- Why this is supervised binary classification
-- Data quality: zeros in some medical measurement columns can represent missing/unrecorded values in this dataset; verify and treat carefully
-- Why a pipeline is used to prevent preprocessing mismatch
-- Why class imbalance can make accuracy misleading
-- Precision vs recall trade-off
-- Why this dataset is not representative of all populations and cannot be used clinically
-- The current assistant is retrieval-based, not LLM-generated
-
-## Resume note
-
-Do not claim technologies or components that you did not personally run and understand. Mention actual metrics from `reports/metrics.json` only after the script runs successfully.
